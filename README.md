@@ -1,74 +1,35 @@
-<H1 align="center">Buenas!!</H1>
+# Hi, I'm Julian 👋
 
-- Soy actual estudiante de la [UNLP](https://www.info.unlp.edu.ar).
-- Actualmente estoy estudiando las carreras de:
-  -  ATIC	-	[Analista en Tecnologia de la Informacion y Comunicacion](https://www.info.unlp.edu.ar/analista-programador-universitario-plan-2021/)
-  -  APU		-	[Analista Programador Universitario](https://www.info.unlp.edu.ar/analista-programador-universitario-plan-2021/)
+Software Developer at [Webshop Manager](https://webshopmanager.com), based in La Plata, Argentina.
 
-###
-- Estoy orientado mas que nada a Web Development.
-  -  Principalmente uso MEAN y MERN.
+- 💼 I build and maintain the integrations of a multi-tenant SaaS e-commerce platform: payment, shipping, tax and email apps shared by every store on it.
+- 🎓 Graduated from [UNLP](https://www.info.unlp.edu.ar) (Facultad de Informática) as Analista en Tecnologías de la Información y la Comunicación (ATIC).
+## Tech stack
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 
+## University coursework
 
-<h2 align="center">Github Stats :bar_chart:</h2>
+<details>
+<summary>Repos from my courses at UNLP (2022–2025)</summary>
 
-<p align="center" height="100px" ><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuintanaJulian&langs_count=10&theme=dark&layout=compact" alt="QuintanaJulian :: Top Lenguajes" /></p>
+| Year | Courses |
+| --- | --- |
+| 2022 | [CADP](https://github.com/QuintanaJulian/CADP---Conceptos-de-Algoritmos-Datos-y-Programas) · [MATE 1](https://github.com/QuintanaJulian/MATE-1---Matematica-1) · [OC](https://github.com/QuintanaJulian/OC---Organizacion-de-Computadoras) · [AC](https://github.com/QuintanaJulian/AC---Arquitectura-de-Computadoras) · [MATE 2](https://github.com/QuintanaJulian/MATE-2---Matematica-2) · [Taller de Programación](https://github.com/QuintanaJulian/Taller-de-Programacion) |
+| 2023 | [AyED](https://github.com/QuintanaJulian/AyED---Algoritmos-y-Estucturas-de-Datos) · [FOD](https://github.com/QuintanaJulian/FOD---Fundamentos-de-Organizacion-de-Datos) · [Seminario JS](https://github.com/QuintanaJulian/Seminario-JS---JavaScript) · [DBD](https://github.com/QuintanaJulian/DBD---Desarollo-de-Base-de-Datos) · [IS1](https://github.com/QuintanaJulian/IS1---Ingenieria-Software-1) · [ISO](https://github.com/QuintanaJulian/ISO---Introduccion-a-Sistemas-Operativos) · [OO1](https://github.com/QuintanaJulian/OO1---Orientacion-a-Objetos-1) |
+| 2024 | [IS2](https://github.com/QuintanaJulian/IS2---Ingenieria-de-Software-2) |
+| 2025 | [Introducción a la Ciberseguridad: CTF write-ups](https://github.com/QuintanaJulian/ic-ctf-writeups) |
 
-
-<h2 align="center">Lenguajes y Herramientas:</h2>
-<p align="center"> 
-	<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-	<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-	<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>   
-	<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-	<a href="" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-plain.svg" alt="angularjs" width="40" height="40"/> </a>
-	<a href="" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-	<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-	<a href="" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="express" width="40" height="40"/> </a>
-	<a href="" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-	<a>...</a>
-</p>
-
-
-<h2> </h2>
-<h2> </h2>
-<h1 align="center">Materias UNLP</h1>
-<p align="center">Las cosas de la facultad las cargue en un dia de forma medio rapida, cuando tenga tiempo lo voy a ir poniendo bien, con estilos y organizando las carpetas de cada materia</p>
-
-
-<h3 align="center">Primer Año</h3>
-<div align="center">
-	<p align="center">Primer cuatrimestre - 2022</p>
-	<a href="https://github.com/QuintanaJulian/CADP---Conceptos-de-Algoritmos-Datos-y-Programas">CADP</a>
-	<a href="https://github.com/QuintanaJulian/MATE-1---Matematica-1">MATE 1</a>
-	<a href="https://github.com/QuintanaJulian/OC---Organizacion-de-Computadoras">OC</a>
- 	<p align="center">Segundo cuatrimestre - 2022</p>
-	<a href="https://github.com/QuintanaJulian/AC---Arquitectura-de-Computadoras">AC</a>
-	<a href="https://github.com/QuintanaJulian/MATE-2---Matematica-2">MATE 2</a>
-	<a href="https://github.com/QuintanaJulian/Taller-de-Programacion">Taller de Programacion</a>
-</div>
-<h2></h2>
-<h3 align="center">Segundo Año</h3>
-<div align="center">
-	<p align="center">Primer cuatrimestre - 2023</p>
-	<a href="https://github.com/QuintanaJulian/AyED---Algoritmos-y-Estucturas-de-Datos">AYED</a>
-	<a href="https://github.com/QuintanaJulian/FOD---Fundamentos-de-Organizacion-de-Datos">FOD</a>
-	<a href="https://github.com/QuintanaJulian/Seminario-JS---JavaScript">Seminario JS</a>
- 	<p align="center">Segundo cuatrimestre - 2023</p>
-	<a href="https://github.com/QuintanaJulian/DBD---Desarollo-de-Base-de-Datos">DBD</a>
-	<a href="https://github.com/QuintanaJulian/IS1---Ingenieria-Software-1">IS1</a>
-	<a href="https://github.com/QuintanaJulian/ISO---Introduccion-a-Sistemas-Operativos">ISO</a>
-	<a href="https://github.com/QuintanaJulian/OO1---Orientacion-a-Objetos-1">OO1</a>
-</div>
-
-<h2></h2>
-<h3 align="center">Tercer Año</h3>
-<div align="center">
-	<p align="center">Primer cuatrimestre - 2024</p>
-	<a href="https://github.com/QuintanaJulian/">IS2</a>
-	<a href="https://github.com/QuintanaJulian/">OO2</a>
-	<a href="https://github.com/QuintanaJulian/">PC</a>
-	<a href="https://github.com/QuintanaJulian/">RyC</a>
-</div>
-
+</details>
