@@ -4,7 +4,7 @@ Software Developer at [Webshop Manager](https://webshopmanager.com), based in La
 
 - 💼 I build and maintain the integrations of a multi-tenant SaaS e-commerce platform: payment, shipping, tax and email apps shared by every store on it.
 - 🎓 Graduated from [UNLP](https://www.info.unlp.edu.ar) (Facultad de Informática) as Analista en Tecnologías de la Información y la Comunicación (ATIC).
-<!-- - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) -->
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/julian-quintana/)
 
 ## Tech stack
 
